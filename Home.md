@@ -6,5 +6,5 @@
 
 ##naming conventions
 _privatefield <br>
-newMethod
+newMethod <br>
 normal_variable

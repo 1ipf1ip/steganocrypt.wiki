@@ -6,3 +6,4 @@
 
 ##naming conventions
 _privatefield
+newMethod

@@ -7,3 +7,4 @@
 ##naming conventions
 _privatefield <br>
 newMethod
+normal_variable

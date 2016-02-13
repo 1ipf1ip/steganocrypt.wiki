@@ -6,7 +6,7 @@
 * measuring if hiding of data was successful 
 
 ##naming conventions
-ClassOfSomething {<br>
+`ClassOfSomething {<br>
     PRIVATE_STATIC_FIELD <br>
     _private_field<br>
     public_field<br>
@@ -25,4 +25,4 @@ ClassOfSomething {<br>
     }<br>
     <br>
     //GETTERS&SETTERS
-}
+}`

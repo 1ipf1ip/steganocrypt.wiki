@@ -9,4 +9,5 @@
 _privatefield <br>
 newMethod <br>
 normal_variable <br>
-PRIVATE_STATIC_FIELD
+PRIVATE_STATIC_FIELD <br>
+ClassOfSomething

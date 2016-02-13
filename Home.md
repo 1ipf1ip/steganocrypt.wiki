@@ -6,8 +6,23 @@
 * measuring if hiding of data was successful 
 
 ##naming conventions
-_privatefield <br>
-newMethod <br>
-normal_variable <br>
-PRIVATE_STATIC_FIELD <br>
-ClassOfSomething
+ClassOfSomething {<br>
+    PRIVATE_STATIC_FIELD <br>
+    _private_field<br>
+    public_field<br>
+    Constructor() {<br>
+        for (int i = 0; i < 10; i++) {<br>
+            newMethod();<br>
+        }<br>
+    }<br>
+    <br>
+    public rettype publMethod(partype param) {<br>
+        <br>
+    }<br>
+    <br>
+    private rettype privMethod(partype param) {<br>
+        <br>
+    }<br>
+    <br>
+    //GETTERS&SETTERS
+}

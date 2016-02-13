@@ -8,4 +8,5 @@
 ##naming conventions
 _privatefield <br>
 newMethod <br>
-normal_variable
+normal_variable <br>
+PRIVATE_STATIC_FIELD

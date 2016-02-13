@@ -6,6 +6,9 @@
 * measuring if hiding of data was successful 
 
 ##naming conventions
+`public void inti(test i) {
+    ksjdf;
+}`
 `ClassOfSomething {<br>
     PRIVATE_STATIC_FIELD <br>
     _private_field<br>

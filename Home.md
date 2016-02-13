@@ -8,8 +8,10 @@
 ##naming conventions
     ClassOfSomething {
         PRIVATE_STATIC_FIELD
+
         _private_field
         public_field
+
         Constructor() {
             for (int i = 0; i < 10; i++) {
                 newMethod();

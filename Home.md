@@ -2,6 +2,7 @@
 
 ##TODO 
 
+* test whether carrier medium is valid (run extractGZIP() before compressing)
 * measuring if hiding of data was successful 
 
 ##naming conventions
